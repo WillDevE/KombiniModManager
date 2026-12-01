@@ -3798,7 +3798,7 @@ dependencies = [
 name = "kombini-import"
 version = "0.3.3"
 dependencies = [
- "base64 0.22.1",
+ "base64 0.23.1",
  "flate2",
  "hex",
  "kombini-core",
